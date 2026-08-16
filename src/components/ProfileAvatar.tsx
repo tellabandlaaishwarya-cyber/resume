@@ -1,5 +1,6 @@
 import React from 'react';
 import { PERSONAL_INFO } from '../data/portfolioData';
+import profilePic from '../../assets/profilepic.jpg';
 
 interface ProfileAvatarProps {
   size?: 'hero' | 'card' | 'avatar' | 'resume';
@@ -10,8 +11,6 @@ export const ProfileAvatar: React.FC<ProfileAvatarProps> = ({
   size = 'hero',
   className = ''
 }) => {
-import profilePic from '../../assets/profilepic.jpg';
-
   const portraitUrl = profilePic;
 
   if (size === 'avatar') {
